@@ -12,3 +12,4 @@
   * [**Fetch**](https://github.com/alexeyrybak/blitz/wiki/Basics#fetch)
   * [**Other internal methods**](https://github.com/alexeyrybak/blitz/wiki/Basics#other-internal-methods)
 * [**Callbacks and plugins**](https://github.com/alexeyrybak/blitz/wiki/Callbacks-and-plugins)
+* [**Performance notes**](https://github.com/alexeyrybak/blitz/wiki/Performance-notes)
