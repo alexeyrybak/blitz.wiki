@@ -1,4 +1,4 @@
-## [IF|UNLESS]/ELSEIF/ELSE statments
+## [IF|UNLESS]/ELSEIF/ELSE statements
 
 It's a simple as `{{ IF $a }} if-a {{ ELSEIF $b }} else-if-b {{ ELSE }} default {{ END }}`. `{{ UNLESS $a }}` will work instead of `{{ IF $a }}` as well, but no "ELSEUNLESS" is provided. Simple expressions are supported too: `$a >= $b, 2 < $a, $a == "bla-bla"`. 
 
