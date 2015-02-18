@@ -11,3 +11,4 @@
   * [**Debugging**](https://github.com/alexeyrybak/blitz/wiki/Basics#debugging) 
   * [**Fetch**](https://github.com/alexeyrybak/blitz/wiki/Basics#fetch)
   * [**Other internal methods**](https://github.com/alexeyrybak/blitz/wiki/Basics#other-internal-methods)
+* [**Callbacks and plugins**](https://github.com/alexeyrybak/blitz/wiki/Callbacks-and-plugins)
