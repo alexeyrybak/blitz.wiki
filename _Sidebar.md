@@ -13,3 +13,5 @@
   * [**Other internal methods**](https://github.com/alexeyrybak/blitz/wiki/Basics#other-internal-methods)
 * [**Callbacks and plugins**](https://github.com/alexeyrybak/blitz/wiki/Callbacks-and-plugins)
 * [**Performance notes**](https://github.com/alexeyrybak/blitz/wiki/Performance-notes)
+* [**Template API**](https://github.com/alexeyrybak/blitz/wiki/Template-API)
+* [**View API**](https://github.com/alexeyrybak/blitz/wiki/View-API)
