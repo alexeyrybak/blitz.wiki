@@ -1,4 +1,4 @@
-## load($body)
+## load
 
 `Load()` just loads template body from variable:
 
@@ -8,7 +8,7 @@ $T->load('Have a lot of {{ $what}}!');
 $T->display(array('what' => 'fun'));
 ```
 
-## set($vars)
+## set
 
 Set variables or complex iteration data into the current context. Set accepts mixed $vars that represent internal iteration state: when it's array - it's interpreted as list.
 
@@ -65,15 +65,15 @@ Hello dude!
 Hello world!
 ```
 
-## parse([$vars])
+## parse
 
 `Parse()` method sets $vars and returns rendered template as string. Vars structure has the same semantics as for `set()`. You can just say `echo $T->parse($vars)` instead of `$T->set($vars)` and `$T->display()` in previous example. 
 
-## display([$vars])
+## display
 
 `Display()` method sets `$vars` and outputs rendered template. Vars structure has the same semantics as for `set()`. You can just say `$T->display($vars)` instead of `$T->set($vars)` and `$T->display()` in previous example. 
 
-## block($path, $vars [, $iterate_nonexistant = FALSE])
+## block
 
 `Block()` populates context `$path` with `$vars`. When `$iterate_nonexistant` is TRUE `block()` will not check if this `$path` is valid (this may be useful for complex templates with includes). main.tpl:
 
@@ -109,11 +109,11 @@ Do I make myself clear, Lebowski?
 - Sorry, I wasn't listening
 ```
 
-## fetch($path, $vars)
+## fetch
 
 `Fetch()` method outputs context `$path` rendered with `$vars`. Example (TODO)
 
-## include($filename, $vars)
+## include
 
 In some cases you need to include a template from your PHP-code. This happens quite rarely and basically it's a bad style cause this increases template controller/code coupling, but if you need to do this without creating Blitz instance - you can use `include()` method. Consider this php code:
 
@@ -171,7 +171,7 @@ test2:  v2=1  v2=2  v2=3  v2=4  v2=5
 
 Note that we used an additional 3rd parameter in block method. This parameter tells blitz to iterate /test1 and /test2 blocks without any check if corresponding context exists. Include is processed at the execution stage, that's why Blitz knows nothing about included templates structure when setting varibles or iterating contexts. 
 
-## clean(), cleanGlobals()
+## clean, cleanGlobals
 
 `Clean()` method just cleans-up all template iterations and sets the template in the initial stage as if it was just created:
 
@@ -215,7 +215,7 @@ empty
 
 `CleanGlobals()` is the same but cleans globals, not iteration data. 
 
-## setGlobals($global_vars), getGlobals()
+## setGlobals, getGlobals
 
 `getGlobals()` returns globals hash array, `setGlobals($global_vars)` - adds `$global_vars` to the global variables hash:
 
@@ -268,7 +268,7 @@ array(1) {
 
 Please remember that usually you don't need to pass local variables to every block - you can just use "scope lookups" with `blitz.scope_lookup_limit` and varibles from parent blocks will be visible in inner blocks. Here `$local` is passed to "/context" just because we needed this variable to have different values in the root "/" and "/context". 
 
-## hasContext($path)
+## hasContext
 
 This method just checks if the context exists or not and returns TRUE/FALSE correspondingly.
 
@@ -289,18 +289,18 @@ bool(true)
 bool(false)
 ```
 
-## context($path)
+## context
 
 TODO
 
-## iterate($path [, $iterate_nonexistant])
+## iterate
 
 TODO
 
-## getContext()
+## getContext
 
 TODO
 
-## getStruct()
+## getStruct
 
 `getStruct()` - returns template structure as an array of available paths.
