@@ -115,7 +115,18 @@ foreach (array('Dude', 'Donny', 'Sobchak') as $i_name) {
 }
 ```
 
-You can use any variable name instead of `$_first` but then you need to set this variable manually from controller. `$_first` is a predefined variable, equal to 1 when it's the first block iteration and 0 otherwise. Other predefined loop variables are: `$_last`, `$_total`, `$_num`, `$_even`, `$_odd`. Most of these variables have clear meaning, `$_total` is a number of context iterations and `$_num` is a current number starting with 1, `$_even` and `$_odd` are 1 or 0 depending on if the current iteration value is even or odd. 
+You can use any variable name instead of `$_first` but then you need to set this variable manually from controller. `$_first` is a predefined variable, equal to 1 when it's the first block iteration and 0 otherwise. 
+
+Predefined loop variables are: 
+- `$_first` — 1 if the current iteration is the first, 0 otherwise
+- `$_last` — 1 if the current iteration is the last, 0 otherwise
+- `$_total` — number of context iterations
+- `$_num` — current number starting with 1
+- `$_even` — 1 if the current iteration value is even, 0 otherwise
+- `$_odd` — 1 if the current iteration value is odd, 0 otherwise
+- `$_top` — first-in-the-list iteration item
+- `$_parent` — parent iteration item
+- `$_` — current iteration item
 
 Here we used a short form of `if` as a "method". You can use condition blocks as well:
 
