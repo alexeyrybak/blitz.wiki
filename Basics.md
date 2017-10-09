@@ -244,7 +244,7 @@ These lookups were added in 0.7.5 version and are not supported in previous vers
 
 ## Includes
 
-In previous section you could see an example of so called "internal method" - `if()`. These are statements like function calls in the template code. Blitz has several internal methods like this - and one of them is `include()`. Just say: `{{ inlcude("some.tpl") }}` or `{{ include($file) }}` - that's it. Works same way as PHP itself. How does variable scope work with include? Right the same way as if the include statement was replaced by the content from the included file. Let's see the example. Included template represents the list of names:
+In previous section you could see an example of so called "internal method" - `if()`. These are statements like function calls in the template code. Blitz has several internal methods like this - and one of them is `include()`. Just say: `{{ include("some.tpl") }}` or `{{ include($file) }}` - that's it. Works same way as PHP itself. How does variable scope work with include? Right the same way as if the include statement was replaced by the content from the included file. Let's see the example. Included template represents the list of names:
 
 ```
 Cast: {{ BEGIN cast }}{{ UNLESS $_first }}, {{ END }}{{ $name }}{{ END }}
