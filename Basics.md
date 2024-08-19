@@ -126,7 +126,7 @@ Predefined loop variables are:
 - `$_odd` — 1 if the current iteration value is odd, 0 otherwise
 - `$_top` — first-in-the-list iteration item
 - `$_parent` — parent iteration item
-- `$_` — current iteration item
+- `$_num` — current iteration item
 
 Here we used a short form of `if` as a "method". You can use condition blocks as well:
 
